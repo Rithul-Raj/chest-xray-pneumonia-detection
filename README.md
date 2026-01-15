@@ -91,4 +91,12 @@ It must **not** be used for real medical diagnosis or clinical decision-making.
 
 ---
 
+## Deployment Note
+
+- The core ML model and inference pipeline are identical across deployments.
+- Streamlit was used for local development and initial UI.
+- Gradio was used for Hugging Face Spaces deployment due to better runtime stability on HF CPU environments.
+
+---
+
 
