@@ -1,0 +1,7 @@
+tensorflow==2.20.0
+numpy
+scipy
+scikit-learn
+streamlit
+pillow
+opencv-python
